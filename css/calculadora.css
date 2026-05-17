@@ -6,7 +6,7 @@
   
   /*Background general*/
   body {
-      background-color: rgb(32, 154, 219);
+      background-color: rgb(42, 62, 105);
   }
   
   /*Estructura principal*/
@@ -17,9 +17,9 @@
     height: 100vh;
     }
   
-    /*Fondo blanco calculadora*/
+    /*Fondo blanco gris*/
     .bloque{
-      background-color: white;  
+      background-color: rgb(19, 18, 18);  
       padding: 60px 10px 5px;
       border-radius: 10px;
     }
@@ -201,7 +201,7 @@
   
     /*Linea negra logo*/
     .bloquePanasonic{
-      background-color: black;
+      background-color: rgb(164, 14, 14);
       border-radius: 5px;
     } 
   
