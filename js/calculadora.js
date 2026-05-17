@@ -84,19 +84,19 @@ function calcularResultado(){
     //Según el valor encontrado en la posición 1 del array, realiza una operación.
     switch(valores[1]){
         case '+':
-            resultado = (parseFloat(valores[0]) + parseFloat(valores[2])).toFixed(4);
+            resultado = parseFloat(parseFloat(valores[0]) + parseFloat(valores[2])).toFixed(4);
             limpiarValores(resultado);
             break;
         case '-':
-            resultado = (parseFloat(valores[0]) - parseFloat(valores[2])).toFixed(4);
+            resultado = parseFloat(parseFloat(valores[0]) - parseFloat(valores[2])).toFixed(4);
             limpiarValores(resultado);
             break;
         case '/':
-            resultado = (parseFloat(valores[0]) / parseFloat(valores[2])).toFixed(4);
+            resultado = parseFloat(parseFloat(valores[0]) / parseFloat(valores[2])).toFixed(4);
             limpiarValores(resultado);
             break;
         case '*':
-            resultado = (parseFloat(valores[0]) * parseFloat(valores[2])).toFixed(4);
+            resultado = parseFloat(parseFloat(valores[0]) * parseFloat(valores[2])).toFixed(4);
             limpiarValores(resultado);
             break;
     }  
